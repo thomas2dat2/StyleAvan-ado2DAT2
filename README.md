@@ -1,1 +1,0 @@
-# StyleAvan-ado2DAT2
